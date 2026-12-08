@@ -5,11 +5,10 @@
 ### AI/ML & GenAI Engineer · 4th-Year B.Tech CSE · Prayagraj, India
 
 I build **production LLM systems** with LangGraph and FastAPI, with a focus on **evals, guardrails and observability**.
-Open to **AI/ML and GenAI engineering internships**.
+Open to **AI/ML and GenAI engineering internships/jobs**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanchit-yadav-26a849341)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ysanchit78@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME)
 
 </div>
 
@@ -32,7 +31,6 @@ Open to **AI/ML and GenAI engineering internships**.
 
 - Built **KeepWarm**, a service that keeps servers awake on Railway, Render, Vercel and Cloudflare. Stack: FastAPI, AsyncIO, Redis and PostgreSQL, with a background scheduler (jitter, exponential backoff, dead-letter queue), SSRF guardrails (DNS pinning, private-IP blocklist, Redis token-bucket rate limiting) and live SSE telemetry. Shipped with Docker Compose and GitHub Actions CI/CD.
 - Built read-only **LangGraph/TypeScript platform adapter tools** for Vercel and Cloudflare under strict constraints (GET-only, no secret passthrough, bounded outputs), delivered as a fully tested multi-file project.
-- Extended the company's desktop AI agent with new capabilities and improved its latency and accuracy (`ADD_METRIC`, e.g. "cut p95 latency by X%").
 - Reviewed and debugged production services (TypeScript Node.js and Python FastAPI/LangGraph), including an OIDC URL-normalization bug, an evidence-budget flaw that broke analysis for customers with many repositories, and incorrect HTTP error-status mapping.
 - Tested features across the product and gave structured feedback to the team.
 
@@ -42,8 +40,8 @@ Open to **AI/ML and GenAI engineering internships**.
 
 | Project | What it does | Highlights | Links |
 |---|---|---|---|
-| **Multi-Agent Personal Assistant** | Email, research, calendar and travel agents | LangGraph + FastAPI; v2 adds Redis, Qdrant, Supabase, Langfuse, Docker Compose, CI/CD | [Repo](https://github.com/sanchit-yadav/multi-agent-assistant) · [Live demo](https://multi-agent-assistant-omega.vercel.app/) |
-| **Lab Report Explainer** | Upload a blood report (JPEG/PNG/PDF) and get a plain-language explanation | RAG-based extraction and explanation | [Repo](https://github.com/sanchit-yadav/Lab-Report-Explainer) · [Live demo](https://lab-report-explainer-lake.vercel.app/) |
+| **Multi-Agent Personal Assistant** | Email, research, calendar and travel agents | LangGraph + FastAPI; v2 adds Redis, Qdrant, Supabase, Langfuse, Docker Compose, CI/CD | [Repo](https://github.com/sanchit-yadav/multi-agent-assistant) · [Live demo](https://multi-agent-assistant-omega.vercel.app) |
+| **Lab Report Explainer** | Upload a blood report (JPEG/PNG/PDF) and get a plain-language explanation | RAG-based extraction and explanation | [Repo](https://github.com/sanchit-yadav/Lab-Report-Explainer) · [Live demo](https://lab-report-explainer-lake.vercel.app) |
 
 
 ---
@@ -65,17 +63,6 @@ Open to **AI/ML and GenAI engineering internships**.
 - 🔭 Hardening my projects with evals, guardrails, security testing and citations
 - 🧱 Taking agentic systems from prototype to production (observability, CI/CD, deployment)
 - 🧮 Steady DSA practice in Python
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sanchit-yadav&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanchit-yadav&layout=compact&theme=default&hide_border=true)
-
-</div>
 
 ---
 
